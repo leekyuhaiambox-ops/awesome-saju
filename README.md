@@ -20,6 +20,7 @@ Saju (사주) is the Korean adaptation of the East Asian Four Pillars of Destiny
 
 - [Saju Fortune (사주명리 풀이)](https://tarofortune.pythonanywhere.com) — Free Korean four-pillars calculator with EN+KR interpretations. 60 day-pillar archetypes, five elements, ten gods, twelve life stages, daily luck. No signup. ★ Flagship reference.
 - [Saju Fortune (English)](https://tarofortune.pythonanywhere.com/en) — English-language version of the above, with full interpretations.
+- [YinYangCode](https://yinyangcode.com/) — Free English BaZi (Chinese four pillars) calculator using true solar time; shows the four pillars, Day Master and five-element balance. No signup.
 
 ## 60 Day-Pillar References
 
@@ -27,6 +28,7 @@ Saju (사주) is the Korean adaptation of the East Asian Four Pillars of Destiny
 - [60 Day-Pillars Index (English)](https://tarofortune.pythonanywhere.com/en/sixty-pillars) — Same in English.
 - [Day Pillar × Career](https://tarofortune.pythonanywhere.com/sixty-pillars/0/career) — Career-fit interpretation for each of the 60 day pillars.
 - [Day Pillar × Love](https://tarofortune.pythonanywhere.com/sixty-pillars/0/love) — Romantic compatibility patterns per day pillar.
+- [The 60 Day Masters (English, BaZi naming)](https://yinyangcode.com/day-master/) — One page per day pillar (e.g. Yin Fire Rabbit / 丁卯), with Na Yin, twelve stages and the 2027 Ding-Wei year per pillar.
 
 ## Daily Luck (일진)
 
@@ -66,6 +68,7 @@ These are companion tools by the same author, useful in Korean daily life:
 
 - [BaZi (Wikipedia)](https://en.wikipedia.org/wiki/Bazi) — Background article on the underlying Chinese system.
 - [Four Pillars of Destiny (Wikipedia)](https://en.wikipedia.org/wiki/Four_Pillars_of_Destiny) — Broader astrological framework.
+- [jiazi](https://github.com/Tommyapi/jiazi) — MIT, zero-dependency JavaScript table of the 60 pillars with English names, Na Yin and an exact day-pillar function.
 
 ## Contributing
 
