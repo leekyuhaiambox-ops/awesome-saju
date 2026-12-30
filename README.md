@@ -47,6 +47,7 @@ Saju (사주) is the Korean adaptation of the East Asian Four Pillars of Destiny
 ## Compatibility (궁합)
 
 - [Two-Person Compatibility](https://tarofortune.pythonanywhere.com/compatibility) — Match two birth charts for relationship analysis.
+- [XuanSeal](https://xuanseal.com/saju/compatibility) — Free English Korean Saju compatibility (궁합) calculator comparing two birth charts by Ilgan stem chemistry, Ilji spouse-palace harmony, and Ohaeng five-element balance.
 
 ## Korean Local Tools
 
